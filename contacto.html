@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Contacto – Laura Joyería</title>
+</head>
+<body class="contactoPrincipal">
+
+ 
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+ 
+  <header role="banner">
+    <div class="header-izq">
+      <a href="index.html" class="logo-texto" aria-label="Laura Joyería – Ir a inicio">LAURA</a>
+    </div>
+
+   
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+
+    
+   <div class="page-hero">
+      <h1 id="contacto-titulo">
+          Escríbenos<br>
+          <em lang="en">"We'd love to hear from you."</em><br>
+          <em>¿Tienes alguna duda o comentario? ¡Escríbenos! Contestaremos a la brevedad posible.</em>
+        </h1>
+    </div>
+
+    <section class="contenedor-formulario">
+      <form
+        role="form"
+        aria-label="Formulario de contacto"
+        action="#"
+        method="post"
+        class="contentForm"
+        novalidate
+      >
+        <fieldset>
+          <legend><span class="span">Tus datos</span></legend>
+
+          <div class="fila">
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre completo"
+                autocomplete="given-name"
+                aria-required="true"
+                required>
+            </div>
+
+            <div class="campo">
+              <label for="email">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Tu correo electrónico"
+                autocomplete="email"
+                aria-required="true"
+                required>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Número de teléfono</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Tu número telefónico"
+              autocomplete="tel"
+              aria-required="true"
+              required>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="6"
+              placeholder="Escribe algo..."
+              aria-required="true"
+              required></textarea>
+          </div>
+
+          <button type="submit">Enviar Mensaje</button>
+
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <span class="footer-logo" aria-label="Laura Joyería">LAURA</span>
+
+    <nav class="nav-footer" aria-label="Navegación del pie de página">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <p class="footer-copy">© 2025 Laura Joyería. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
